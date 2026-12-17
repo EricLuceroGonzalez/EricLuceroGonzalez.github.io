@@ -5,7 +5,7 @@ date: "2026-12-17"
 order: 4
 author: "Eric Lucero"
 socialThumbnail: ""
-coverImage: "https://res.cloudinary.com/dcvnw6hvt/image/upload/v1797464179/elCronopio/Blog-posts/Gemini_Generated_Image_7c3f97a3f4001895_gewxso.jpg"
+coverImage: "https://res.cloudinary.com/dcvnw6hvt/image/upload/v1797464179/elCronopio/Blog-posts/prism_overleaf.jpg"
 coverImageAlt: 'Ilustración sobre el cierre de OpenAI Prism y la pérdida de propiedad sobre nuestros archivos digitales.'
 title: "El cierre adelantado de OpenAI Prism: cuando la nube secuestra tu trabajo"
 shortTitle: "El cierre de OpenAI Prism"
@@ -49,7 +49,7 @@ Muchos sospechan que —en realidad no sé si son muchos, pero piensa mal y acer
 
 ## El oportunismo del mercado: Overleaf entra en escena
 
-Como era de esperarse, en el ecosistema tecnológico el vacío dura segundos. Apenas se confirmó el apagón de Prism, **Overleaf** lanzó una campaña agresiva de captación con una [página dedicada](overleaf.com/for/prism-alternative) exclusivamente a los afectados y anuncios pagados en buscadores posicionándose como el refugio seguro para quienes se quedaron en la calle. Sin embargo, hasta esta campaña se vio afectada, porque depende de la existencia del botón de descargar tus archivos comprimidos de Prism, que desapareció de la noche a la mañana. La ironía es que Overleaf, que se presenta como la alternativa segura, __también es un servicio en la nube__ con planes gratuitos limitados y planes de pago que pueden resultar prohibitivos para estudiantes.
+Como era de esperarse, en el ecosistema tecnológico el vacío dura segundos. Apenas se confirmó el apagón de Prism, **Overleaf** lanzó una campaña agresiva de captación con una [página dedicada](https://www.overleaf.com/for/prism-alternative) exclusivamente a los afectados y anuncios pagados en buscadores posicionándose como el refugio seguro para quienes se quedaron en la calle. Sin embargo, hasta esta campaña se vio afectada, porque depende de la existencia del botón de descargar tus archivos comprimidos de Prism, que desapareció de la noche a la mañana. La ironía es que Overleaf, que se presenta como la alternativa segura, __también es un servicio en la nube__ con planes gratuitos limitados y planes de pago que pueden resultar prohibitivos para estudiantes.
 
 >**La solución que te ofrecen para escapar de una jaula en la nube es mudarte a otra jaula en la nube**, una que, como ya vimos en la prueba de estrés del post anterior, te corta la compilación a los 10 segundos en su plan gratuito y te cobra una suscripción mensual en cuanto tu trabajo crece de verdad.
 
@@ -83,6 +83,18 @@ No es romanticismo ni tecnofobia, sino más bien algo de desconfianza en la conc
 La tecnología es una herramienta extraordinaria cuando amplifica nuestra capacidad de crear, calcular y compilar. Pero el día en que entregamos las llaves de nuestra biblioteca y de nuestro escritorio a un servidor ajeno, dejamos de ser autores para convertirnos en usuarios dependientes.
 
 Instala tu distribución en local. Haz copias en tu propio repositorio Git. Y, de vez en cuando, apaga la pantalla y escribe en papel. Al menos eso sí seguirá siendo tuyo mañana.
+
+## Si tenías proyectos en Prism, haz esto hoy
+
+Si el apagón te pilló con una tesis, un *paper* o un borrador dentro de `prism.openai.com`, el tiempo corre en contra: OpenAI aceptará solicitudes de exportación hasta el **1 de enero de 2027** y borrará definitivamente todos los datos el **1 de febrero de 2027**.
+
+Según lo que están reportando otros usuarios en Reddit (`r/PrismOpenAI`) y en los foros de la comunidad de OpenAI en las últimas horas, el proceso automatizado no es tan sencillo como parece. Esto es lo que conviene hacer hoy mismo:
+
+1. **Envía el correo oficial especificando el nombre exacto de cada proyecto:** Escribe a `support@openai.com` desde la misma dirección vinculada a tu cuenta de Prism con el asunto `Prism project export`. En el cuerpo del mensaje incluye tu correo y la lista exacta de los nombres de tus proyectos para que el sistema automatizado pueda identificarlos.
+2. **Ojo con el error del bot de soporte (muy frecuente):** Varios usuarios han reportado que la IA de soporte responde por error enviando un enlace para exportar el historial de **ChatGPT** en lugar de los archivos de Prism. Si te pasa esto, **no lo des por resuelto**: responde insistiendo en que necesitas el *Prism project export* y pide que escalen el caso al equipo técnico de Prism.
+3. **No esperes una entrega inmediata:** Quienes ya lograron que el sistema identifique sus proyectos están recibiendo un correo de confirmación que advierte que no hay un plazo estimado de entrega (*ETA*): si lo pediste antes del 1 de enero, es posible que recibas los archivos **después** de esa fecha. Guarda una captura de pantalla de tu solicitud enviada con fecha visible.
+4. **Revisa qué te llegará (y qué se perderá):** La exportación de Prism incluye tus archivos fuente (`.tex`, imágenes y el archivo `.bib`), pero **no conserva** el historial de versiones, los comentarios en línea, los permisos de colaboradores ni la conexión en vivo con Zotero. Si trabajabas con coautores en un proyecto ajeno, pídele al **dueño del proyecto** que envíe la solicitud por su cuenta.
+5. **En cuanto tengas el `.zip`, sálvalo en local:** No te limites a subirlo de inmediato a otro editor en la nube. Descomprímelo en tu ordenador, inicializa un repositorio Git (aunque sea privado) y compila en local con VS Code + LaTeX Workshop o tu editor de preferencia.
 
 ## Referencias
 <ReferenceList>
