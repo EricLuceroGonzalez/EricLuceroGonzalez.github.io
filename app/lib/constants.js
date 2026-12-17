@@ -42,6 +42,11 @@ export const TAG_STYLES = {
     bg: "var(--accent)",
     text: "var(--bg)",
   },
+  // "ia" mapea a lo mismo que "ai"
+  openai: {
+    bg: "black",
+    text: "white",
+  },
   microsoft: {
     bg: "var(--microsoft-blue)",
     text: "var(--bg)",

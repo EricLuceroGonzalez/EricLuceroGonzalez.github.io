@@ -1,0 +1,90 @@
+---
+slug: 'cierre-openai-prism-soberania-digital'
+id: 'latex-006'
+date: "2026-12-17"
+order: 4
+author: "Eric Lucero"
+socialThumbnail: ""
+coverImage: "https://res.cloudinary.com/dcvnw6hvt/image/upload/v1797464179/elCronopio/Blog-posts/Gemini_Generated_Image_7c3f97a3f4001895_gewxso.jpg"
+coverImageAlt: 'Illustration about the shutdown of OpenAI Prism and the loss of ownership over our digital files.'
+title: "The Early Shutdown of OpenAI Prism: When the Cloud Holds Your Work Hostage"
+shortTitle: "The OpenAI Prism Shutdown"
+entryType: "latex"
+excerpt: "OpenAI pulled the plug on Prism two weeks ahead of schedule, locking researchers out of their drafts. A look at digital sovereignty, intellectual property, and the return to analog."
+doctype: ["latex"]
+categories: ["LaTeX","OpenAI","Digital Sovereignty"]
+keywords: ["blog","LaTeX","OpenAI","Prism","Overleaf","digital sovereignty","intellectual property","analog","local","thesis"]
+isPublic: true
+isFeatured: false
+interactive: false
+topic: "latex"
+isTop: false
+---
+
+Just a few weeks ago, in my previous post on [typesetting LaTeX online vs. locally](https://www.google.com/search?q=/latex/latex-online-local), I warned about a risk we often take for granted: the fragility of the new cloud editors (and data-hosting services in general) popping up amid the AI boom—those ubiquitous *vibe-coded* sites. I said then that if they shut down the server tomorrow, your entire environment would vanish.
+
+It didn't take long to prove the point. **OpenAI just pulled the plug on Prism**, its free cloud platform for scientific $\LaTeX$ typesetting, leaving thousands of students and researchers staring at a connection error in their browsers.
+
+## An Abrupt Blackout
+
+When [OpenAI launched Prism on January 27, 2026](https://openai.com/index/introducing-prism/)—built on top of Crixet, a free Overleaf alternative that OpenAI acquired—the pitch was seductive: a **free** cloud workspace with built-in AI assistance to typeset equations, manage citations, and draft scientific papers with zero setup. Essentially, Overleaf backed by OpenAI, with AI baked in, for free.
+
+In October, after folding its science division into Codex, the company announced it would sunset the service on **January 1, 2027**. Many researchers marked that date on their calendars, figuring they had enough runway to wrap up the semester or submit a draft. OpenAI provided instructions for a one-click compressed archive export, giving users from late October (when the announcement dropped) until January 1 to pull their files. Yet between December 15 and 16, 2026—two weeks ahead of schedule and without prior warning—`prism.openai.com` stopped responding.
+
+The direct `.zip` download button vanished right along with the site. Now, the only path offered by the help center is manually emailing support before the end of the year, **practically begging to get your own files back** before they are permanently wiped in February.
+
+## Why Did They Shut It Down? Suspicion Over Training Data and IP
+
+Beyond the usual corporate talk about "product consolidation" or pivoting toward coding environments like Codex, abruptly shutting down a free tool built specifically for academia raises some uncomfortable questions.
+
+A hard-to-ignore theory is making the rounds in the scientific community: **Prism operated as a massive funnel for capturing high-level human knowledge**.
+
+Think about what a researcher uploads to a $\LaTeX$ editor versus what actually gets published: it’s not just the polished, peer-reviewed PDF. It’s the entire **raw thought process**, building incrementally from a blank page to the final product: unfinished drafts, half-baked mathematical proofs, complex TikZ code, unpublished experimental data, and tables of negative results that never make it into a journal. It’s also peer comments, style edits, in-platform prompts, cross-references, and annotations that capture scientific reasoning in real time. **All of that is pure gold for training AI models designed to understand and generate technical knowledge.**
+
+> Whenever a tech giant offers a thing with **free compute** (in this case, for compiling $\LaTeX$) and free AI assistance to the entire world, the real product is rarely the thing.
+
+Many suspect—well, I don't know if it's *many*, but assume the worst and you'll usually be right—that once they harvested a massive corpus of structured technical data and authentic scientific reasoning, the mission was accomplished, and the storefront could be shuttered.
+
+## Market Opportunism: Overleaf Enters the Chat
+
+As expected, vacuums in the tech ecosystem last about three seconds. The moment Prism's blackout was confirmed, **Overleaf** rolled out an aggressive acquisition campaign featuring a [dedicated landing page](https://www.google.com/search?q=overleaf.com/for/prism-alternative) exclusively for displaced users and paid search ads positioning itself as a safe haven for anyone left out in the cold. Still, even that campaign took a hit, since it relied on Prism's compressed download button—the very one that disappeared overnight. The irony is that Overleaf, pitching itself as the safe alternative, **is also a cloud service** with restrictive free tiers and paid plans that can be prohibitively expensive for students.
+
+> **The solution they offer to escape one cloud cage is moving into another cloud cage**—one that, as we saw in the stress test from the previous post, times out your compilation at 10 seconds on the free tier and puts you on a monthly subscription the moment your project actually scales.
+
+## The Erosion of Digital Ownership
+
+In their book *The Costs of Connection*, Nick Couldry and Ulises A. Mejías draw an analogy—or rather, a continuation of the term—between historical colonization and the extraction of data for profit. They describe how digital ownership has steadily eroded in recent years, and how Big Tech has nudged users into voluntarily surrendering possession of their own data and work—a practice operating on the exact same logic as classic colonialism. They specifically call this **data colonialism**: the appropriation of social resources and user-generated data of all kinds without genuine consent. And keep in mind, this book came out in 2019, long before the generative AI chatbot explosion.
+
+In *historical colonialism*, there was the concept of *terra nullius* ("nobody's land")—territories declared free and up for grabs, even though people were already living there. In *data colonialism*, the data generated by users on these platforms (both free and paid) is treated as **free raw material**.
+
+Prism’s abrupt shutdown is a textbook example. In the book, the authors define the **Cloud Empire**: the overarching global order that reorganizes resources, labor, and even human imagination around the premise that life itself must be converted into extractable, monetizable data.
+
+Picture the very real scenario playing out for plenty of people this week: a PhD or Master’s student planning to print their thesis today or send the final draft to their advisor, trusting the January 1 deadline the company had put in writing. Overnight, their `.tex` files, figures, and bibliography are held hostage behind a support ticket. Even if there’s no trouble requesting your data via email and the company returns everything within a reasonable window, it’s frustrating—and frankly unfair—to have to ask permission to get back what already belongs to you.
+
+This digital authoritarianism isn't unique to OpenAI; it’s a symptom of an era where we’ve been gradually pushed into giving up ownership of our own stuff:
+
+* **Music and film:** We pay perpetual fees to platforms like Spotify or Netflix, where songs and movies vanish from the catalog without notice the moment a license expires, leaving us with nothing after years of paying.
+* **Books:** We buy revocable licenses on e-readers where the storefront can alter or pull a text remotely. (Incidentally, on the very same day I was writing this and heard about Prism shutting down, the shutdown of Anna's Archive was also announced.)
+* **Intellectual work:** We upload manuscripts, notes, and code to proprietary cloud apps without keeping a local plain-text copy. I’d like to think we’re a long way from seeing this happen on platforms like Google Drive, Dropbox, Microsoft OneDrive, Amazon Web Services (AWS), or other storage systems.
+
+When everything lives on someone else’s server, **you don’t own your work—you’re a precarious tenant**. And the landlord can change the locks in the middle of the night.
+
+### Rethinking the Return to Analog (and Local)
+
+Against this backdrop, it’s no coincidence that more engineers, researchers, and writers are leading a dual retreat: **moving back to local compilation** on our own machines, and **returning to paper** to think through and record what actually matters. At least my social feeds (courtesy of my algorithm) suggest a growing wave of people dusting off notebooks, spinning up homelabs, and hunting down older secondhand laptops.
+
+It’s not nostalgia or technophobia—it’s healthy skepticism toward Big Tech’s concentration of power, paired with serious resilience in the face of an unpredictable future:
+
+1. **A `.tex` file on your hard drive is indestructible:** It doesn’t depend on a startup surviving, an AI giant shifting its roadmap, or an active internet connection. It’s plain text you can open today and forty years from now ([or a hundred years, as Donald Knuth suggested in this post](https://www.google.com/search?q=/latex/que-es-tex-1%23pero-c%25C3%25B3mo-tex-puede-imprimir)).
+2. **A paper notebook has no timeouts or terms of service:** When you write by hand in a journal, sketch a diagram in pencil, or paste a museum ticket into a physical diary, nobody can revoke your access, train a model on your crossed-out drafts, or shut down the platform two weeks ahead of schedule.
+
+Technology is an extraordinary tool when it amplifies our ability to create, compute, and typeset. But the day we hand over the keys to our library and our desk to someone else’s server, we stop being authors and become dependent users.
+
+Install your distribution locally. Back everything up to your own Git repository. And every once in a while, close the screen and write on paper. At least that will still be yours tomorrow.
+
+## References
+<ReferenceList>
+  <ReferenceItem id="1" text="Migration guide from Prism to Codex" url="https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide#top" />
+  <ReferenceItem id="2" text="Nick Couldry y Ulises A. Mejías, 
+  El costo de la conexión: cómo los datos colonizan la vida humana y se la apropian para el capitalismo. Ediciones Godot, 2022" url="https://www.tienda.edicionesgodot.com.ar/productos/el-costo-de-la-conexion" />
+</ReferenceList> 
