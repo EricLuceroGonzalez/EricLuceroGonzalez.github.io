@@ -6,6 +6,9 @@ import StyledComponentsRegistry from "./lib/registry.js";
 import ThemeColorSync from "./components/ThemeColorSync.js";
 import { MotionConfig } from "motion/react";
 
+const themeScriptProps =
+  typeof window === "undefined" ? undefined : { type: "application/json" };
+
 const Providers = ({ children }) => {
   return (
     <StyledComponentsRegistry>
@@ -13,6 +16,7 @@ const Providers = ({ children }) => {
         defaultTheme="system"
         enableColorScheme={true}
         themes={["light", "dark"]}
+        scriptProps={themeScriptProps}
       >
         <GlobalStyleWrapper />
         {/* Color de la barra del navegador según el tema que se ve */}
